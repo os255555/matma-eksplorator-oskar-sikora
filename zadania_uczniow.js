@@ -7,13 +7,15 @@
 // 3. W Części 3 (po wdrożeniu na Cloudflare) zmień pole 'wdrozenieCloudflare' na:
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
+// === EDYTUJ TYLKO PONIŻSZE POLA W CUDZYSŁOWACH ===
+
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Oskar Sik",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Obniżka ceny w sklepie",
+    trescZadania: "Bluza kosztuje 200 zł. Oblicz jej cenę po obniżce o 15% (wpisz samą liczbę).",
+    wzorMatematyczny: "200 - (0,15 × 200) = ?",
+    poprawnaOdpowiedz: "170",
+    podpowiedz: "Najpierw oblicz 10% ze 200 zł, potem dodaj połowę tej kwoty i odejmij od ceny początkowej.",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
