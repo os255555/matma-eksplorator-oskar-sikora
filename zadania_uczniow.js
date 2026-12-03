@@ -10,7 +10,7 @@ const profilUcznia = {
     imieNazwisko: "Oskar Sik",
     klasa: "4 Technikum Programistyczne",
     tytulZadania: "Obniżka ceny w sklepie",
-    trescZadania: "Bluza kosztuje 200 zł. Oblicz jej cenę po obniżce o 15% (wpisz samą liczbę).",
+    trescZadania: "Bluza kosztuje 200 zł. Oblicz jej cenę po obniżce o 15%.",
     wzorMatematyczny: "200 - (0,15 × 200) = ?",
     poprawnaOdpowiedz: "170",
     podpowiedz: "Najpierw oblicz 10% ze 200 zł, potem dodaj połowę tej kwoty i odejmij od ceny początkowej.",
