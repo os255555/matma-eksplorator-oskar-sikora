@@ -14,5 +14,5 @@ const profilUcznia = {
     wzorMatematyczny: "200 - (0,15 × 200) = ?",
     poprawnaOdpowiedz: "170",
     podpowiedz: "Najpierw oblicz 10% ze 200 zł, potem dodaj połowę tej kwoty i odejmij od ceny początkowej.",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!",
 };
